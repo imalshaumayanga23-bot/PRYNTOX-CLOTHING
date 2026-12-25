@@ -1,0 +1,1 @@
+PRYNTOX static website. Upload all files and assets folder to GitHub Pages root. No Node.js or build step required. HTML, CSS and vanilla JS. Cart stored locally; WhatsApp order requires user to send. No live inventory, prices, payments or backend. Product photos are supplied images; some retain original backgrounds. Logo and two graphic tees have transparent cutouts.
